@@ -4,7 +4,7 @@
 
 Upload an image of hot-rolled steel. A YOLOv8 model marks each defect, counts them by type and returns PASS or FAIL at a confidence threshold you choose. Use it as a web app or through an API. Every inspection is logged.
 
-**Live demo:** not deployed yet
+**Live demo:** https://huggingface.co/spaces/asadehsan/yolov8-quality-inspector
 
 **Result:** mAP@50 of **0.736** on 179 test images, with no known overlap between test and training steel. It is strong on patches and weak on crazing: see [Results](#results).
 

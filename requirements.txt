@@ -218,7 +218,7 @@ setuptools==84.2.1
     # via torch
 shellingham==1.5.4
     # via typer
-spaces==0.53.0
+spaces==0.52.1
     # via -r requirements.in
 starlette==1.11.2
     # via

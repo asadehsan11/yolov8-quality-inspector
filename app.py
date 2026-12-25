@@ -15,6 +15,7 @@ from src.schemas import DEFAULT_CONFIDENCE, MAX_CONFIDENCE, MIN_CONFIDENCE
 from src.service import MAX_BYTES, inspect_image
 
 PROFILE_URL = "https://github.com/asadehsan11"
+REPO_URL = f"{PROFILE_URL}/yolov8-quality-inspector"
 HISTORY_COLUMNS = ["Time (UTC)", "File", "Verdict", "Defects", "Top confidence", "Threshold"]
 CSS_PATH = Path(__file__).parent / "assets" / "style.css"
 THEME = gr.themes.Base(
@@ -34,6 +35,7 @@ INTRO = """
 WAITING = '<div class="waiting">The verdict will appear here.</div>'
 FOOTER = f"""
 <div class="footer">Built by <a href="{PROFILE_URL}" target="_blank">Asad Ehsan</a>.
+<a href="{REPO_URL}" target="_blank">Source code</a>.
 Trained on NEU-DET by K. Song and Y. Yan, Northeastern University.
 A demo, not a certified inspection system.</div>
 """

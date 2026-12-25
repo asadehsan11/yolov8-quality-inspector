@@ -369,7 +369,7 @@ shellingham==1.5.4
     # via
     #   -c requirements.txt
     #   typer
-spaces==0.53.0
+spaces==0.52.1
     # via
     #   -c requirements.txt
     #   -r requirements.in

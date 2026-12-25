@@ -1,0 +1,50 @@
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dataset: NEU-DET states no licence, so its images and labels are never published here
+data/*
+!data/.gitkeep
+!data/overlap_pairs.csv
+*.zip
+
+# Model weights, training runs and sample predictions (these contain dataset images)
+*.pt
+*.onnx
+runs/
+reports/samples/
+*samples_private*/
+
+# Images are blocked everywhere, except an app screenshot. The exported charts are SVG files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+!reports/demo.png
+
+# Inspection log (local SQLite database)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+.gradio/

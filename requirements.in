@@ -1,0 +1,15 @@
+# Direct dependencies. requirements.txt is the full lock built from this file:
+# uv pip compile requirements.in --universal --python-version 3.12 -o requirements.txt
+#
+# torch stays at 2.13.0: the newest version on the Hugging Face ZeroGPU supported list
+# (checked 26 December 2026). torchvision 0.28.0 is the release built for it.
+# pydantic stays at 2.12.5: Spaces install gradio[mcp], which does not accept newer versions.
+fastapi==0.168.5
+gradio==6.34.0
+pydantic==2.12.5
+python-multipart
+spaces==0.53.0
+torch==2.13.0
+torchvision==0.28.0
+ultralytics==8.4.258
+uvicorn

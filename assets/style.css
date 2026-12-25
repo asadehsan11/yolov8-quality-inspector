@@ -1,0 +1,51 @@
+.gradio-container {
+    --ink: #16181D;
+    --paper: #FFFFFF;
+    --soft: #565B66;
+    --rule: #C9CDD4;
+    --marker: #FFE534;
+    max-width: 1080px !important;
+    margin: 0 auto !important;
+}
+.dark .gradio-container, .gradio-container.dark {
+    --ink: #F2F3F5;
+    --paper: #16181D;
+    --soft: #A9AFBB;
+    --rule: #3A3F49;
+}
+
+.brand {font-weight: 800; font-size: 1.05rem; color: var(--ink); border-bottom: 3px solid var(--ink); padding-bottom: .5rem;}
+.intro h1 {font-size: 2.4rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.1; margin: .8rem 0 .5rem; color: var(--ink);}
+.intro p {color: var(--soft); font-size: 1.05rem; max-width: 38rem; margin: 0 0 1rem;}
+
+#inspect {background: var(--ink); color: var(--paper); border: 2px solid var(--ink); font-weight: 700;}
+#inspect:hover {background: var(--marker); color: #16181D;}
+button:focus-visible, a:focus-visible {outline: 3px solid var(--ink) !important; outline-offset: 2px;}
+
+/* Verdict: a wide plate, readable from a distance */
+.verdict {display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; padding: .9rem 1.1rem; color: #FFF;}
+.verdict strong {font-size: 2.6rem; font-weight: 800; line-height: 1; letter-spacing: .02em; color: #FFF;}
+.verdict span {font-size: 1rem; color: #FFF;}
+.verdict.fail {background: #B3261E;}
+.verdict.pass {background: #1E6B3A;}
+.waiting {border: 1px dashed var(--rule); color: var(--soft); padding: 1.4rem 1.1rem;}
+.notice {border-left: 6px solid var(--marker); background: color-mix(in srgb, var(--marker) 16%, transparent); color: var(--ink); padding: .8rem 1rem;}
+
+.gradio-container button[role="tab"][aria-selected="true"] {color: var(--ink) !important; font-weight: 700;}
+.gradio-container button[role="tab"][aria-selected="true"]::after {background: var(--ink) !important;}
+
+.verdict + table, .verdict + table :is(tr, th, td) {border: 0;}
+.verdict + table {width: 100%; border-collapse: collapse; margin-top: .8rem; color: var(--ink);}
+.verdict + table th {text-align: left; font-weight: 600; color: var(--soft); font-size: .9rem; border-bottom: 1px solid var(--ink); padding: .4rem 0;}
+.verdict + table td {border-bottom: 1px solid var(--rule); padding: .45rem 0;}
+.verdict + table :is(td, th):not(:first-child) {text-align: right; font-variant-numeric: tabular-nums;}
+.key {display: inline-block; width: .85rem; height: .85rem; margin-right: .5rem; border: 1px solid #16181D; vertical-align: -.1rem;}
+.meta {color: var(--soft); font-size: .9rem; margin-top: .6rem; overflow-wrap: anywhere;}
+
+.footer {border-top: 1px solid var(--rule); color: var(--soft); margin-top: 1.5rem; padding-top: .8rem; font-size: .88rem;}
+.footer a {color: var(--ink); margin: 0; padding: 0;}
+
+@media (max-width: 640px) {
+    .intro h1 {font-size: 1.9rem;}
+    .verdict strong {font-size: 2.1rem;}
+}
